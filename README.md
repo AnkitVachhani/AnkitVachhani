@@ -1,16 +1,17 @@
-## Hi there 👋
+### 👋 Hi, I'm Ankit
 
-<!--
-**AnkitVachhani/AnkitVachhani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Full-Stack Developer specializing in SaaS development, AI integration, automation, and cloud infrastructure.
 
-Here are some ideas to get you started:
+I design and build scalable, production-ready applications, from backend architecture and APIs to modern frontend interfaces.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I work on:**
+- Full-Stack Web Development
+- SaaS Platforms & Enterprise Applications
+- AI/LLM Integration & Intelligent Automation
+- REST APIs & Microservices
+- Cloud Infrastructure, Docker & DevOps
+- Database Design & Performance Optimization
+
+**Tech Stack:** Python, TypeScript, JavaScript, React, Next.js, Node.js, PostgreSQL, Redis, Docker, AWS, Laravel.
+
+🚀 Passionate about solving complex technical challenges and building reliable software that scales.
